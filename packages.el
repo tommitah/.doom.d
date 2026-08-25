@@ -4,6 +4,9 @@
 ;; It's in melpa repositories
 (package! cider)
 
+;; Prime harpoon like package for managing bookmarks/tags in projects
+(package! harpoon)
+
 (package! alabaster-theme
   :recipe (:host github
            :repo "davidhmartin/alabaster-theme-emacs"))
