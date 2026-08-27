@@ -78,6 +78,8 @@
 (after! cider
   (setq cider-repl-init-code
         '("((requiring-resolve 'hashp.install/install!))")))
+;; enables using cider for test running (includes the deps the TEST/DEV aliases have)
+(setq cider-clojure-cli-aliases ":dev:test")
 
 ;;; THEMING
 ;; TRANSPARENCY FOR WHOLE FRAME
